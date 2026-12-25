@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Pre-Read — VALORANT tactical scouting</title>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <span class="mark">PR</span>
+    <div>
+      <h1>Pre-Read</h1>
+      <span id="coverage" class="coverage"></span>
+      <p class="sub">Opponent utility and Operator tendencies, straight from pro match data.</p>
+    </div>
+  </div>
+  <div class="source">Data: GRID · 2025–26 VCT Americas, Masters, Game Changers</div>
+</header>
+
+<main>
+  <section class="controls">
+    <label>Team <select id="team"></select></label>
+    <label>Map <select id="map"></select></label>
+    <div class="seg" id="side">
+      <button data-side="defender" class="on">Defence</button>
+      <button data-side="attacker">Attack</button>
+    </div>
+    <div class="chips" id="classes"></div>
+    <label class="toggle"><input type="checkbox" id="opToggle"/> Operator holds</label>
+  </section>
+
+  <section class="board">
+    <div class="stage">
+      <canvas id="cv" width="1024" height="1024"></canvas>
+      <div class="legend" id="legend"></div>
+    </div>
+    <aside class="panel">
+      <h2>Scouting brief</h2>
+      <div id="brief" class="brief"></div>
+      <h2>Sample</h2>
+      <div id="sample" class="sample"></div>
+      <h2>Operator / sniper</h2>
+      <div id="oper" class="oper"></div>
+    </aside>
+  </section>
+</main>
+<footer>Built for the Cloud9 x JetBrains Sky's The Limit Hackathon 2026. Match data provided by GRID; VALORANT is a trademark of Riot Games.</footer>
+<script src="app.js"></script>
+</body>
+</html>
