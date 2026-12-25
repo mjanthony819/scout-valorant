@@ -1,0 +1,18 @@
+# Riot map art is fetched, not committed
+web/assets/maps/
+
+# GRID / Cloud9 hackathon data and everything derived from it - never commit (see docs/DATA-LICENSE-NOTES.md)
+web/data/scout.json
+web/data/callouts.json
+data/
+/tmp/
+*.jsonl
+*.jsonl.zst
+
+# the GRID starter clone must never be committed (licence) or nested in this repo
+stl-hackathon-2026-grid-starter/
+.work/
+
+__pycache__/
+*.pyc
+.idea/
